@@ -13,4 +13,4 @@ Welcome to my data analytics repository! This portfolio showcases four end-to-en
 1. Each project is contained within its own folder above, featuring its own dataset, scripts, or dashboard files.
 2. Clone this repository locally using:
    ```bash
-   git clone [https://github.com/hladhithakonthala/data-analytics.git](https://github.com/hladhithakonthala/data-analytics.git)
+   git clone [https://github.com/hladhithakonathala/data-analytics.git](https://github.com/hladhithakonathala/data-analytics.git)
